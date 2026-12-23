@@ -1,0 +1,25 @@
+{
+  "name": "ata-producao",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sistema de atas de reunião de produção, com Supabase",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "test:sql": "node scripts/testar-sql.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "read-excel-file": "^9.3.32"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
