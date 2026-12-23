@@ -582,3 +582,8 @@ grant execute on function
   public.alterar_prazo_pendencia(uuid, date, text)
   to authenticated;
 grant select on public.pendencias_v to authenticated;
+
+-- Permissões básicas do usuário logado (as regras de acesso acima continuam valendo).
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+grant usage, select on all sequences in schema public to authenticated;
